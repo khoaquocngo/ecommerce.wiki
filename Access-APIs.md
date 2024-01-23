@@ -45,3 +45,5 @@
   ```
 
 - Workflow
+  - ![SignUp drawio](https://github.com/khoaquocngo/ecommerce/assets/56310352/9721c7fb-0142-4d16-be04-ce03a235579f)
+
